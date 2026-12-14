@@ -1,0 +1,136 @@
+[
+  {
+    "path": "public/assets/brand/dc-mark-acid.png",
+    "bytes": 2087,
+    "width": 479,
+    "height": 225
+  },
+  {
+    "path": "public/assets/brand/dc-mark-acid.svg",
+    "bytes": 584
+  },
+  {
+    "path": "public/assets/brand/dc-mark-black.png",
+    "bytes": 2088,
+    "width": 479,
+    "height": 225
+  },
+  {
+    "path": "public/assets/brand/dc-mark-black.svg",
+    "bytes": 584
+  },
+  {
+    "path": "public/assets/brand/dc-mark-white.png",
+    "bytes": 2092,
+    "width": 479,
+    "height": 225
+  },
+  {
+    "path": "public/assets/brand/dc-mark-white.svg",
+    "bytes": 584
+  },
+  {
+    "path": "public/assets/brand/dc-wordmark-black.png",
+    "bytes": 2494,
+    "width": 851,
+    "height": 172
+  },
+  {
+    "path": "public/assets/brand/dc-wordmark-black.svg",
+    "bytes": 4340
+  },
+  {
+    "path": "public/assets/brand/dc-wordmark-white.png",
+    "bytes": 2497,
+    "width": 851,
+    "height": 172
+  },
+  {
+    "path": "public/assets/brand/dc-wordmark-white.svg",
+    "bytes": 4340
+  },
+  {
+    "path": "public/assets/campaign/bonus-01-seated.webp",
+    "bytes": 179842,
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "path": "public/assets/campaign/hero-01.webp",
+    "bytes": 102218,
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "path": "public/assets/campaign/lookbook-01-full-body.webp",
+    "bytes": 155464,
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "path": "public/assets/campaign/lookbook-02-raw-fabric.webp",
+    "bytes": 210796,
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "path": "public/assets/campaign/lookbook-03-motion.webp",
+    "bytes": 163562,
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "path": "public/assets/campaign/lookbook-04-portrait.webp",
+    "bytes": 201628,
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "path": "public/assets/campaign/lookbook-05-product-focus.webp",
+    "bytes": 316408,
+    "width": 1086,
+    "height": 1448
+  },
+  {
+    "path": "public/assets/campaign/lookbook-06-wear-the-noise.webp",
+    "bytes": 182946,
+    "width": 1672,
+    "height": 941
+  },
+  {
+    "path": "public/assets/products/dc-001-static-hoodie-back.webp",
+    "bytes": 57430,
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "path": "public/assets/products/dc-001-static-hoodie-front.webp",
+    "bytes": 47142,
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "path": "public/assets/products/dc-002-noise-tee-back.webp",
+    "bytes": 61442,
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "path": "public/assets/products/dc-002-noise-tee-front.webp",
+    "bytes": 61904,
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "path": "public/assets/products/dc-003-signal-cargo-back.webp",
+    "bytes": 40744,
+    "width": 768,
+    "height": 1024
+  },
+  {
+    "path": "public/assets/products/dc-003-signal-cargo-front.webp",
+    "bytes": 43794,
+    "width": 768,
+    "height": 1024
+  }
+]

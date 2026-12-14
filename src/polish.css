@@ -1,0 +1,64 @@
+.sound { order:1; margin-left:2vw; min-height:44px; white-space:nowrap; letter-spacing:.03em }
+.sound::before { content:''; display:inline-block; width:.55em; height:.55em; border:1px solid currentColor; margin-right:.6em }
+.sound[aria-pressed=true]::before { background:var(--accent); border-color:var(--accent) }
+@media (max-width:980px), (max-aspect-ratio:1/1) {
+  .sound { margin-left:auto; margin-right:4vw; order:0; font-size:10px }
+}
+@media (max-width:355px) {
+  .brand img { height:18px }
+  .sound { margin-right:9px; font-size:9px }
+}
+.cursor { position:fixed; top:0; left:0; pointer-events:none; z-index:9; background:var(--accent); color:var(--bg); padding:7px 12px; font-size:12px; margin:12px }
+.frame-open, .window { display:block; min-height:0; width:100%; height:100% }
+.frame-open { position:relative; cursor:zoom-in }
+.frame-open::after { content:'↗'; position:absolute; top:12px; right:12px; font-size:18px; text-shadow:0 1px 5px #000 }
+.frame-open:focus-visible { outline-offset:-3px }
+figure:last-child .frame-open { height:auto }
+.viewer { width:100%; height:100dvh; padding:0 var(--edge); margin:0 }
+.viewer[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:1vh }
+.viewer button { min-height:54px }
+.viewer button:hover, .viewer button[aria-pressed=true] { color:var(--accent) }
+.lightbox { overflow:auto; touch-action:pan-y; cursor:grab; user-select:none }
+.lightbox img { width:100%; height:100%; object-fit:contain; display:block }
+.lightbox[data-zoom=true] { touch-action:auto; cursor:auto }
+.lightbox[data-zoom=true] img { width:auto; min-width:100%; height:auto; min-height:100%; object-fit:contain }
+.viewer-tools { gap:3vw; padding-bottom:env(safe-area-inset-bottom) }
+.viewer-tools span { flex:1; text-align:center }
+@media (max-width:650px) {
+  .viewer-tools { flex-wrap:wrap; gap:0 }
+  .viewer-tools span { flex:0 0 100%; order:-1; padding-top:10px }
+}
+.angles button.magnify { display:block; position:relative; width:100%; overflow:hidden; cursor:zoom-in; touch-action:pan-y }
+.magnify .views { transform-origin:var(--x,50%) var(--y,50%) }
+.magnify[aria-pressed=true] { cursor:zoom-out; touch-action:none }
+.magnify[aria-pressed=true] .views { transform:scale(2.35) }
+.zoom-label { position:absolute; right:10px; bottom:10px; font:400 27px/1 var(--body); color:var(--accent) }
+footer .studio { padding:0 }
+@media (hover:hover) and (pointer:fine) {
+  .magnify:hover .views { transform:scale(1.7) }
+  .magnify[aria-pressed=true]:hover .views { transform:scale(2.35) }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .magnify .views { transition:transform .23s ease-out }
+  .studio strong { transition:color .22s,letter-spacing .3s }
+  .studio:hover strong, .studio:focus-visible strong { color:var(--text); letter-spacing:.002em }
+  .frame-open::after { transition:transform .2s }
+  .frame-open:hover::after { transform:translate(3px,-3px) }
+  .viewer[open] { animation:open-frame .22s ease-out }
+  @keyframes open-frame { from { opacity:0; transform:scale(.98) } }
+  @media (pointer:fine) and (min-width:981px) {
+    .photo { scale:1.018 }
+  }
+  @media (pointer:coarse) {
+    .grain { animation-duration:1.4s }
+    .frame-open img { transition:opacity .28s }
+    .frame-open[tabindex="-1"] img { opacity:.62 }
+  }
+}
+.viewer button:focus-visible { outline-offset:-2px }
+.lightbox[data-zoom=true] { cursor:grab }
+.lightbox:active { cursor:grabbing }
+.lightbox[data-zoom=true] img { min-width:155%; min-height:155% }
+@media (max-width:560px) {
+  .viewer-tools button { min-width:64px }
+}
